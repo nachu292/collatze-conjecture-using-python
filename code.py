@@ -1,9 +1,12 @@
+sec = []
+
 while True:
     num = input("enter the number:  ")
     if not num.isdigit():
         print("error : enter a number")
     else:
         num = int(num)
+        sec.append(num)
         break
 
 
@@ -21,6 +24,7 @@ while True:
     if num % 2 == 0:
         print("its even")
         num = divide(num)
+        sec.append(num)
         print(f"result n/2 : {num}")
     elif num == 1:
         print("collatz conjecture proved")
@@ -29,4 +33,5 @@ while True:
     else:
         print("odd")
         num = add(num)
+        sec.append(num)
         print(f"result 3(n) + 1: {num}")
